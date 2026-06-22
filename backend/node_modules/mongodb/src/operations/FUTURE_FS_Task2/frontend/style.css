@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    padding:20px;
+}
+
+.product{
+    border:1px solid #ddd;
+    padding:15px;
+    margin:10px;
+    width:200px;
+}
+
+button{
+    padding:8px;
+    cursor:pointer;
+}
